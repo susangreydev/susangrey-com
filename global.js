@@ -18,8 +18,7 @@ expandedImage.style.borderRadius = "20px";
 expandedImage.style.cursor = "pointer";
 lightbox.appendChild(expandedImage);
 document.getElementById("contact_button").addEventListener("click", emailScript);
-document.getElementById("profile_email_icon").addEventListener("click", emailScript);
 document.getElementById("profile_img").addEventListener("click", expandProfileImage);
-lightbox.addEventListener("click", function() {
+lightbox.addEventListener("click", () => {
     lightbox.style.display = "none";
 });
