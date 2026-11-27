@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101822">
+  <title>Susan Grey | Actress &amp; Vocalist</title>
+  <link rel="stylesheet" href="./global.css">
+  <script defer src="./global.js"></script>
+</head>
+<body>
+  <dialog id="intro" aria-label="Susan Grey introduction">
+    <div class="intro-art"><img id="intro-img" alt=""></div>
+    <button id="skip" class="small-button" type="button">Skip intro</button>
+  </dialog>
+
+  <header class="masthead">
+    <span class="banner-name" aria-hidden="true">Susan Grey</span>
+    <img id="banner-img" src="./0.gif" alt="Susan Grey" fetchpriority="high">
+  </header>
+
+  <main class="wrap">
+    <section class="hero" aria-labelledby="name">
+      <div class="portrait-frame">
+        <a id="portrait-link" href="./0.png" aria-label="View Susan Grey’s full headshot">
+          <img id="portrait" src="./0.png" alt="Susan Grey’s headshot">
+          <span class="zoom-mark" aria-hidden="true">⤢</span>
+        </a>
+        <span class="initials" aria-hidden="true">SG</span>
+      </div>
+      <div class="hero-copy">
+        <h1 id="name">Susan <em>Grey</em></h1>
+        <p class="profession">Professional actress, solo vocalist<br class="wide-break"> &amp; choral performer</p>
+        <a class="booking-button" href="mailto:contact@susangrey.com">Contact Susan Grey <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <div class="details">
+      <section aria-labelledby="credits-title">
+        <h2 id="credits-title">Performance highlights</h2>
+        <ul class="credits">
+          <li>Official National Anthem singer for the U.S. Air Force, overseas and here at home.</li>
+          <li>Regular variety performer for senior citizen programs.</li>
+          <li>Mary in Harmony of Faith’s <cite>Lamb of God</cite> (first annual production, 2024).</li>
+        </ul>
+      </section>
+      <section aria-labelledby="repertoire-title">
+        <h2 id="repertoire-title">Repertoire</h2>
+        <p>Susan loves performing greatest hits, pop favorites, oldies, religious music, and Christmas music.</p>
+        <p>She is also available to sing the <em>National Anthem</em>.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer id="contact" class="contact wrap" tabindex="-1">
+    <h2>Booking inquiries</h2>
+    <div class="contact-links">
+      <a id="email" href="mailto:contact@susangrey.com">contact@susangrey.com</a>
+      <button class="small-button" id="copy-email" type="button" hidden>Copy email</button>
+    </div>
+    <span id="copy-status" role="status"></span>
+  </footer>
+
+  <dialog id="lightbox" aria-label="Susan Grey’s full headshot">
+    <button class="small-button" id="close-photo" type="button">Close</button>
+    <img alt="Susan Grey’s full headshot">
+  </dialog>
+</body>
+</html>
