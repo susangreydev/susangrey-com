@@ -1,4 +1,4 @@
-const INTRO_MS = 1500;
+const INTRO_MS = 1850;
 
 const banner = document.querySelector("#banner-img");
 const portrait = document.querySelector("#portrait");
