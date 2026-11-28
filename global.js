@@ -1,4 +1,4 @@
-const INTRO_MS = 1850;
+const INTRO_MS = 1800;
 
 const banner = document.querySelector("#banner-img");
 const portrait = document.querySelector("#portrait");
@@ -18,7 +18,7 @@ function playIntro() {
   if (motion.matches || banner.hidden || location.hash || !intro.showModal) return;
 
   intro.showModal();
-  let timer = setTimeout(closeIntro, 1800);
+  let timer;
   function closeIntro() {
     if (intro.open) intro.close();
   }
@@ -34,12 +34,10 @@ function playIntro() {
     clearTimeout(timer);
     motion.removeEventListener("change", onMotionChange);
   }, { once: true });
-  //document.querySelector("#skip").addEventListener("click", closeIntro);
   motion.addEventListener("change", onMotionChange);
   image.addEventListener("error", closeIntro, { once: true });
   image.addEventListener("load", () => {
     if (!intro.open) return;
-    clearTimeout(timer);
     timer = setTimeout(fadeOut, INTRO_MS);
   }, { once: true });
   image.src = banner.currentSrc || banner.src;
