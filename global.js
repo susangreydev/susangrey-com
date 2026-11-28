@@ -18,7 +18,7 @@ function playIntro() {
   if (motion.matches || banner.hidden || location.hash || !intro.showModal) return;
 
   intro.showModal();
-  let timer;
+  let timer;// = setTimeout(closeIntro, 1800);
   function closeIntro() {
     if (intro.open) intro.close();
   }
@@ -34,10 +34,12 @@ function playIntro() {
     clearTimeout(timer);
     motion.removeEventListener("change", onMotionChange);
   }, { once: true });
+  //document.querySelector("#skip").addEventListener("click", closeIntro);
   motion.addEventListener("change", onMotionChange);
   image.addEventListener("error", closeIntro, { once: true });
   image.addEventListener("load", () => {
     if (!intro.open) return;
+    //clearTimeout(timer);
     timer = setTimeout(fadeOut, INTRO_MS);
   }, { once: true });
   image.src = banner.currentSrc || banner.src;
@@ -69,3 +71,7 @@ if (navigator.clipboard?.writeText) {
     }
   });
 }
+
+document.getElementById("fb").addEventListener("click", () => {
+  window.open("https://www.facebook.com/susangreymusic/");
+});
