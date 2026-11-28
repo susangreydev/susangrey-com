@@ -34,7 +34,7 @@ function playIntro() {
     clearTimeout(timer);
     motion.removeEventListener("change", onMotionChange);
   }, { once: true });
-  document.querySelector("#skip").addEventListener("click", closeIntro);
+  //document.querySelector("#skip").addEventListener("click", closeIntro);
   motion.addEventListener("change", onMotionChange);
   image.addEventListener("error", closeIntro, { once: true });
   image.addEventListener("load", () => {
